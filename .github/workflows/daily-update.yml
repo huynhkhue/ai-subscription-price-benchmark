@@ -1,0 +1,32 @@
+name: Daily Zhihop AI Price Benchmark Sync
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest Zhihop live benchmarks
+        run: python scripts/update_benchmarks.py
+
+      - name: Commit updated benchmarks if changed
+        run: |
+          git config user.name "zhihop-bot"
+          git config user.email "bot@zhihop.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: daily live AI price benchmark sync (zhihop.com)"
+          git push
