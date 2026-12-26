@@ -6,7 +6,7 @@
 
 > **Powered by [智跃 Zhihop (zhihop.com)](https://zhihop.com)** — Real-time, noise-filtered price comparison for **Gemini Ultra 20x (Veo / 30TB)**, **Gemini AI Pro**, **ChatGPT Plus / Team / Pro / Codex**, **Claude Pro / Max (5X/20X) / Claude Code API**, **Cursor Pro**, **SuperGrok**, **Perplexity Pro**, **DeepSeek API**, **Windsurf / Copilot**, plus **500+ live-probed AI API Relays** and **Global Low-Price Regional Official Benchmarks**.
 >
-> *Last automated sync: `2026-12-25 08:46 UTC`*
+> *Last automated sync: `2026-12-26 08:24 UTC`*
 
 ### Quick Links · 公开实时入口
 - 📊 **Live AI Subscription Price Report (实时 AI 会员全网比价日报)**: https://zhihop.com/prices
@@ -22,8 +22,8 @@
 
 # 智跃 Zhihop 实时全网 AI 行情与知识全集（llms-full.txt）
 - 官方网址：https://zhihop.com
-- 数据更新时间：2026年12月25日 16:39 CST
-- 监测范围：1,445 家源头供货商 · 41,260 件实时在售商品（现货 36,215 件） · 501 家 AI API 中转站（平均可用率 99.8%）
+- 数据更新时间：2026年12月26日 16:21 CST
+- 监测范围：1,445 家源头供货商 · 43,197 件实时在售商品（现货 38,406 件） · 501 家 AI API 中转站（平均可用率 99.5%）
 
 ---
 
@@ -31,25 +31,25 @@
 
 | 会员套餐 | 规格标签 | 全网现货最低价 | 市场中位价 | 官网美区基准价 | 最高节省 | 在售商家数 | 实时报价条数 |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Gemini Ultra 20x 顶配](https://zhihop.com/prices/gemini-ultra-20x) | X 爆火 · Veo / 30TB | ¥72.10 | ¥963.05 | ¥1450 | 95% | 166 家 | 1001 条 |
-| [Gemini Ultra 5x (20TB)](https://zhihop.com/prices/gemini-ultra-5x) | 2026 新增中档 · 20TB | ¥120.00 | ¥715.00 | ¥725 | 83% | 126 家 | 484 条 |
-| [Gemini AI Pro 会员](https://zhihop.com/prices/gemini-pro) | 谷歌全家桶 · 5TB | ¥18.30 | ¥127.00 | ¥145 | 87% | 197 家 | 933 条 |
-| [ChatGPT Plus 月付](https://zhihop.com/prices/chatgpt-plus) | 独享 / 代充主力 | ¥25.30 | ¥78.00 | ¥145 | 83% | 231 家 | 799 条 |
-| [ChatGPT Team 车位](https://zhihop.com/prices/chatgpt-team) | 高性价比车位 | ¥15.29 | ¥58.00 | ¥218 | 93% | 9 家 | 25 条 |
-| [ChatGPT Pro ($200)](https://zhihop.com/prices/chatgpt-pro) | 顶配 20X · 深度研究 | ¥580.00 | ¥750.95 | ¥1450 | 60% | 198 家 | 780 条 |
-| [ChatGPT Codex / 编程套餐](https://zhihop.com/prices/chatgpt-codex) | X 热议 · AI 编程 | ¥12.00 | ¥150.00 | ¥145 | 92% | 189 家 | 1589 条 |
-| [Claude Pro 月付](https://zhihop.com/prices/claude-pro) | 编程主力 · 写代码首选 | ¥112.50 | ¥168.20 | ¥145 | 22% | 91 家 | 224 条 |
-| [Claude Team 团队席位](https://zhihop.com/prices/claude-team) | 团队协作 · 更高限额 | ¥100.00 | ¥1230.85 | ¥218 | 54% | 11 家 | 23 条 |
-| [Claude Max (5X / 20X)](https://zhihop.com/prices/claude-max) | X 热议 · Claude Code 顶配 | ¥338.00 | ¥1350.00 | ¥1450 | 77% | 111 家 | 764 条 |
-| [Claude Code 专用 API / 中转](https://zhihop.com/prices/claude-code-api) | 开发者零封号方案 | ¥10.00 | ¥274.00 | ¥145 | 93% | 40 家 | 89 条 |
-| [Cursor Pro 会员](https://zhihop.com/prices/cursor-pro) | AI 编程 IDE 标杆 | ¥32.88 | ¥140.00 | ¥145 | 77% | 9 家 | 19 条 |
-| [Grok / SuperGrok 会员](https://zhihop.com/prices/supergrok) | X 官方 AI 会员 | ¥30.30 | ¥72.00 | ¥218 | 86% | 68 家 | 144 条 |
-| [Perplexity Pro 年付 / 会员](https://zhihop.com/prices/perplexity-pro) | AI 深度检索 · 年付高性价比 | ¥69.99 | ¥308.94 | ¥1450 | 95% | 6 家 | 7 条 |
-| [DeepSeek API 额度与中转](https://zhihop.com/prices/deepseek-api) | 国产开源推理王 | ¥5.67 | ¥31.19 | ¥72 | 92% | 12 家 | 25 条 |
-| [Windsurf / GitHub Copilot](https://zhihop.com/prices/windsurf-copilot) | AI 编程双雄 | ¥36.80 | ¥313.58 | ¥108 | 66% | 4 家 | 6 条 |
-| [Midjourney / AI 绘图会员](https://zhihop.com/prices/midjourney) | AI 视觉出图 | ¥15.00 | ¥33.30 | ¥218 | 93% | 16 家 | 22 条 |
-| [AI API 额度卡 / 兑换码](https://zhihop.com/prices/api-credits) | 开发者灵活直充 | ¥5.10 | ¥20.60 | ¥72 | 93% | 116 家 | 680 条 |
-| [Netflix 4K / Spotify 会员](https://zhihop.com/prices/netflix-spotify) | 海外影音娱乐 | ¥10.10 | ¥44.81 | ¥110 | 91% | 33 家 | 55 条 |
+| [Gemini Ultra 20x 顶配](https://zhihop.com/prices/gemini-ultra-20x) | X 爆火 · Veo / 30TB | ¥89.00 | ¥979.50 | ¥1450 | 94% | 172 家 | 1146 条 |
+| [Gemini Ultra 5x (20TB)](https://zhihop.com/prices/gemini-ultra-5x) | 2026 新增中档 · 20TB | ¥120.00 | ¥715.00 | ¥725 | 83% | 132 家 | 547 条 |
+| [Gemini AI Pro 会员](https://zhihop.com/prices/gemini-pro) | 谷歌全家桶 · 5TB | ¥18.30 | ¥128.00 | ¥145 | 87% | 194 家 | 985 条 |
+| [ChatGPT Plus 月付](https://zhihop.com/prices/chatgpt-plus) | 独享 / 代充主力 | ¥39.60 | ¥82.50 | ¥145 | 73% | 241 家 | 827 条 |
+| [ChatGPT Team 车位](https://zhihop.com/prices/chatgpt-team) | 高性价比车位 | ¥15.29 | ¥72.08 | ¥218 | 93% | 14 家 | 24 条 |
+| [ChatGPT Pro ($200)](https://zhihop.com/prices/chatgpt-pro) | 顶配 20X · 深度研究 | ¥580.00 | ¥747.78 | ¥1450 | 60% | 197 家 | 781 条 |
+| [ChatGPT Codex / 编程套餐](https://zhihop.com/prices/chatgpt-codex) | X 热议 · AI 编程 | ¥12.00 | ¥154.00 | ¥145 | 92% | 181 家 | 1656 条 |
+| [Claude Pro 月付](https://zhihop.com/prices/claude-pro) | 编程主力 · 写代码首选 | ¥120.00 | ¥171.49 | ¥145 | 17% | 88 家 | 244 条 |
+| [Claude Team 团队席位](https://zhihop.com/prices/claude-team) | 团队协作 · 更高限额 | ¥118.66 | ¥1236.00 | ¥218 | 46% | 12 家 | 24 条 |
+| [Claude Max (5X / 20X)](https://zhihop.com/prices/claude-max) | X 热议 · Claude Code 顶配 | ¥338.00 | ¥1293.00 | ¥1450 | 77% | 104 家 | 656 条 |
+| [Claude Code 专用 API / 中转](https://zhihop.com/prices/claude-code-api) | 开发者零封号方案 | ¥10.00 | ¥270.00 | ¥145 | 93% | 41 家 | 96 条 |
+| [Cursor Pro 会员](https://zhihop.com/prices/cursor-pro) | AI 编程 IDE 标杆 | ¥32.88 | ¥96.00 | ¥145 | 77% | 11 家 | 19 条 |
+| [Grok / SuperGrok 会员](https://zhihop.com/prices/supergrok) | X 官方 AI 会员 | ¥29.52 | ¥71.50 | ¥218 | 86% | 71 家 | 141 条 |
+| [Perplexity Pro 年付 / 会员](https://zhihop.com/prices/perplexity-pro) | AI 深度检索 · 年付高性价比 | ¥157.06 | ¥221.00 | ¥1450 | 89% | 6 家 | 7 条 |
+| [DeepSeek API 额度与中转](https://zhihop.com/prices/deepseek-api) | 国产开源推理王 | ¥5.67 | ¥47.30 | ¥72 | 92% | 13 家 | 28 条 |
+| [Windsurf / GitHub Copilot](https://zhihop.com/prices/windsurf-copilot) | AI 编程双雄 | ¥36.80 | ¥695.00 | ¥108 | 66% | 6 家 | 9 条 |
+| [Midjourney / AI 绘图会员](https://zhihop.com/prices/midjourney) | AI 视觉出图 | ¥15.00 | ¥24.79 | ¥218 | 93% | 14 家 | 17 条 |
+| [AI API 额度卡 / 兑换码](https://zhihop.com/prices/api-credits) | 开发者灵活直充 | ¥5.10 | ¥20.00 | ¥72 | 93% | 115 家 | 632 条 |
+| [Netflix 4K / Spotify 会员](https://zhihop.com/prices/netflix-spotify) | 海外影音娱乐 | ¥8.25 | ¥46.97 | ¥110 | 92% | 33 家 | 44 条 |
 
 > 说明：以上为智跃 Zhihop 全网聚合实时统计基准。注册即可免费浏览全站实时列表，开通 ¥9.9/月 基础会员可解锁源头供货商直达拿货链接与收藏对比功能。
 
@@ -78,7 +78,7 @@
 ---
 
 ## 三、全球 AI API 中转站监测概况（共 501 家在线）
-- 平均监测可用率：**99.8%**（每 30 分钟自动探测 `/api/status`）
+- 平均监测可用率：**99.5%**（每 30 分钟自动探测 `/api/status`）
 
 ### 主流模型家族覆盖统计
 - **Claude 系列支持中转站**：462 家
